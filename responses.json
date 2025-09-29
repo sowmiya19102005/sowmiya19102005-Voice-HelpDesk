@@ -1,0 +1,3940 @@
+[
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "software",
+      "crash"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "software",
+      "crash"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "mouse",
+      "issue"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "software",
+      "crash"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "software",
+      "crash"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "can't",
+      "receive",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "software",
+      "crash"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "can't",
+      "print"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "laptop",
+      "battery"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "not sending"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "configure",
+      "email"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "offline"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "application",
+      "error"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "change",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "wifi",
+      "issue"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "raise",
+      "ticket"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "no",
+      "connection"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "network",
+      "problem"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "security",
+      "question"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "reset",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "keyboard",
+      "not working"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "slow",
+      "internet"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "forgot",
+      "password"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "can't",
+      "access",
+      "account"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "account",
+      "issue"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "get",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "update",
+      "credentials"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "can't",
+      "login"
+    ],
+    "response": "To reset your password, visit the password settings page or contact IT support."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "contact",
+      "support"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "email",
+      "setup"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "system",
+      "overheating"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "call",
+      "helpdesk"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "email",
+      "issue"
+    ],
+    "response": "Verify your email settings and contact IT if the issue persists."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "internet",
+      "not working"
+    ],
+    "response": "Please check your router, restart your system, or contact the network team."
+  },
+  {
+    "keywords": [
+      "printer"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "need",
+      "help"
+    ],
+    "response": "You can contact support via helpdesk@example.com or call extension 1234."
+  },
+  {
+    "keywords": [
+      "account",
+      "locked"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "monitor",
+      "problem"
+    ],
+    "response": "Please check the device connections or contact hardware support."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "update",
+      "app"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "install",
+      "software"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "account",
+      "recovery"
+    ],
+    "response": "Submit an account recovery request or contact the admin."
+  },
+  {
+    "keywords": [
+      "printer",
+      "error"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  },
+  {
+    "keywords": [
+      "program",
+      "not working"
+    ],
+    "response": "Try reinstalling the software or updating it to the latest version."
+  },
+  {
+    "keywords": [
+      "printer",
+      "not working"
+    ],
+    "response": "Restart your printer and check its cable or wireless connection."
+  }
+]
